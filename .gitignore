@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Kafka data directories
+kafka-logs/
+zookeeper-data/
+zookeeper-logs/
+data/
+logs/
+
+# Environment / secrets
+.env
+.env.local
+*.env
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
